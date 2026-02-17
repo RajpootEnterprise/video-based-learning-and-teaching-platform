@@ -1,0 +1,39 @@
+.card {
+    max-height: fit-content;
+}
+
+.card-body {
+    padding: 0.5rem;
+    margin: 0.5rem;
+    background-color: #f8f9fa;
+    border-radius: 0.25rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #6c757d;
+}
+
+.card-header {
+    background-color: #343a40;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem 0.25rem 0 0;
+}
+
+.card-footer {
+    background-color: #f8f9fa;
+    padding: 0.5rem 1rem;
+    border-radius: 0 0 0.25rem 0.25rem;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    border-radius: 0.25rem 0.25rem 0 0;
+}

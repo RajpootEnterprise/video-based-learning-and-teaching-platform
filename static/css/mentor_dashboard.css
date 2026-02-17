@@ -1,0 +1,27 @@
+@media (min-width : 768px) {
+    #sidebar {
+        position: sticky !important;
+        top: 160px !important;
+        height: calc(100vh - 60px) !important;
+        
+    }
+}
+
+#sidebar {
+    background-color: rgb(105, 66, 66) ;
+    color: aliceblue;
+}
+
+@media (min-width: 768px) and (max-width: 842px) {
+    #loggedusername {
+        display: none !important;
+    }
+
+    #sidebar div.btn i {
+        font-size: 1.5rem;
+    }
+
+    #sidebar div.btn span {
+        display: none !important;
+    }
+}

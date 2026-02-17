@@ -1,0 +1,71 @@
+root/
+├── index.html
+├── static/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── console.css
+│   │   ├── joinerchoice.css
+│   │   ├── mentorlogin.css
+│   │   └── pingus.css
+│   ├── js/
+│   │   ├── scripts.js
+│   │   ├── console.js
+│   │   └── pingus.js
+│   ├── media/
+│       ├── audios/
+│       └── images/
+│           ├── logo.png
+│           ├── learner.jpeg
+│           ├── mentor.jpeg
+│           ├── hackinbg.jpeg
+│           └── icons.svg
+├── WEB-INF/
+│   ├── views/
+│   │   ├── auth/
+│   │   │   ├── login.jsp
+│   │   │   └── register.jsp
+│   │   ├── user/
+│   │   │   ├── profile.jsp
+│   │   │   └── notifications.jsp
+│   │   ├── learner/
+│   │   │   ├── dashboard.jsp
+│   │   │   ├── progress_tracker.jsp
+│   │   │   ├── certificates.jsp
+│   │   │   └── badges.jsp
+│   │   ├── mentor/
+│   │   │   ├── dashboard.jsp
+│   │   │   ├── manage_courses.jsp
+│   │   │   └── manage_modules.jsp
+│   │   ├── courses/
+│   │   │   ├── catalog.jsp
+│   │   │   ├── details.jsp
+│   │   │   ├── enroll.jsp
+│   │   │   └── payments.jsp
+│   │   ├── modules/
+│   │   │   ├── view.jsp
+│   │   │   ├── content/
+│   │   │   │   ├── video_viewer.jsp
+│   │   │   │   ├── pdf_viewer.jsp
+│   │   │   │   └── quiz_viewer.jsp
+│   │   └── quiz/
+│   │       ├── attempt.jsp
+│   │       └── results.jsp
+│   │   ├── reviews/
+│   │   │   └── course_reviews.jsp
+│   │   ├── feedback/
+│   │   │   └── feedback_replies.jsp
+│   │   ├── admin/
+│   │   │   ├── discounts.jsp
+│   │   │   ├── transactions.jsp
+│   │   │   └── tags.jsp
+│   │   └── coming_soon.jsp
+│   ├── classes/
+│   │   └── controllers/
+│   │       ├── AuthServlet.class
+│   │       ├── LearnerDashboardServlet.class
+│   │       ├── MentorDashboardServlet.class
+│   │       ├── CourseServlet.class
+│   │       └── NotificationServlet.class
+│   └── lib/
+│
+└── coming_soon.jsp
